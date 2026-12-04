@@ -21,28 +21,28 @@
   /* ===== VALORES ACTUALES DEL SITIO (los mismos de css/styles.css) ===== */
   const DEFAULT_PALETTES = {
     dark: {
-      '--bg': '#0b0c10',
-      '--card-bg': 'rgba(15, 15, 18, 0.5)',
-      '--glass-bg': 'rgba(255, 255, 255, 0.045)',
-      '--glass-border': 'rgba(255, 255, 255, 0.09)',
-      '--ink': '#f4efe4',
-      '--ink-soft': 'rgba(244, 239, 228, 0.72)',
-      '--shadow': 'rgba(0, 0, 0, 0.5)',
-      '--gold': '#b8935a',
-      '--gold-light': '#d9c08e',
-      '--gold-dark': '#8c6a32'
+      '--bg': '#1a1412',
+      '--card-bg': 'rgba(38, 27, 23, 0.55)',
+      '--glass-bg': 'rgba(255, 228, 214, 0.05)',
+      '--glass-border': 'rgba(240, 196, 176, 0.13)',
+      '--ink': '#f7ece4',
+      '--ink-soft': 'rgba(247, 236, 228, 0.72)',
+      '--shadow': 'rgba(12, 6, 4, 0.55)',
+      '--gold': '#c8775a',
+      '--gold-light': '#ebb79e',
+      '--gold-dark': '#9a4f37'
     },
     light: {
-      '--bg': '#f3ecdc',
-      '--card-bg': 'rgba(255, 252, 244, 0.72)',
+      '--bg': '#f7ede5',
+      '--card-bg': 'rgba(255, 249, 244, 0.75)',
       '--glass-bg': 'rgba(255, 255, 255, 0.55)',
-      '--glass-border': 'rgba(58, 42, 18, 0.14)',
-      '--ink': '#2b2318',
-      '--ink-soft': 'rgba(43, 35, 24, 0.68)',
-      '--shadow': 'rgba(58, 42, 18, 0.2)',
-      '--gold': '#a9803f',
-      '--gold-light': '#c9a769',
-      '--gold-dark': '#7d5f2d'
+      '--glass-border': 'rgba(110, 60, 42, 0.14)',
+      '--ink': '#3b2620',
+      '--ink-soft': 'rgba(59, 38, 32, 0.7)',
+      '--shadow': 'rgba(110, 60, 42, 0.18)',
+      '--gold': '#b9644a',
+      '--gold-light': '#d9917a',
+      '--gold-dark': '#8a4430'
     }
   };
 
@@ -135,25 +135,25 @@
       background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
       cursor: pointer; color: #cbbfa0;
     }
-    .pt-tab.active { background: #b8935a; color: #17140f; border-color: #b8935a; font-weight: 600; }
+    .pt-tab.active { background: #c8775a; color: #17140f; border-color: #c8775a; font-weight: 600; }
     .pt-row { display: flex; align-items: center; gap: 8px; margin-bottom: 9px; }
     .pt-row label { flex: 1; font-size: 0.72rem; color: #cbbfa0; }
     .pt-row input[type="color"] { width: 30px; height: 26px; padding: 0; border: none; border-radius: 6px; background: none; cursor: pointer; }
-    .pt-row input[type="range"] { width: 56px; accent-color: #b8935a; }
+    .pt-row input[type="range"] { width: 56px; accent-color: #c8775a; }
     .pt-actions { display: flex; gap: 8px; margin-top: 14px; }
     .pt-btn {
       flex: 1; padding: 9px 0; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15);
       background: rgba(255,255,255,0.05); color: #f0e6d0; font-size: 0.68rem;
       letter-spacing: 1px; text-transform: uppercase; cursor: pointer;
     }
-    .pt-btn.primary { background: #b8935a; color: #17140f; border-color: #b8935a; font-weight: 600; }
+    .pt-btn.primary { background: #c8775a; color: #17140f; border-color: #c8775a; font-weight: 600; }
     #paletteToolExport {
       display: none; margin-top: 12px;
     }
     #paletteToolExport.open { display: block; }
     #paletteToolExport textarea {
       width: 100%; height: 150px; font-family: monospace; font-size: 0.68rem;
-      background: #0b0a08; color: #d9c08e; border: 1px solid rgba(255,255,255,0.12);
+      background: #0b0a08; color: #ebb79e; border: 1px solid rgba(255,255,255,0.12);
       border-radius: 8px; padding: 8px; resize: vertical;
     }
     #paletteToolExport p { font-size: 0.65rem; color: #a89878; margin: 8px 0 4px; line-height: 1.5; }

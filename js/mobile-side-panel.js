@@ -36,7 +36,7 @@
       background: var(--glass-bg, rgba(255,255,255,0.045));
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      color: var(--gold-light, #d9c08e);
+      color: var(--gold-light, #ebb79e);
       font-size: 16px;
       align-items: center;
       justify-content: center;
@@ -166,6 +166,9 @@
 
       body.mp-panel-open .coverflow-carousel { max-width: 100%; height: 195px; }
       body.mp-panel-open .card { width: 128px; height: 172px; }
+      body.mp-panel-open .couple-name { font-size: 1.1rem; }
+      body.mp-panel-open .couple-kicker { font-size: 0.45rem; letter-spacing: 2px; margin-bottom: 6px; }
+      body.mp-panel-open .couple-amp { font-size: 0.9rem; }
 
       body.mp-panel-open .v3-form input,
       body.mp-panel-open .v3-form textarea { padding: 10px 12px; font-size: 0.85rem; }
@@ -203,7 +206,7 @@
     }
 
     #mobilePanelToggle:focus-visible {
-      outline: 2px solid var(--gold-light, #d9c08e);
+      outline: 2px solid var(--gold-light, #ebb79e);
       outline-offset: 3px;
     }
   `;

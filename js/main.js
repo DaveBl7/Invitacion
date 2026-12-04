@@ -48,7 +48,7 @@ const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').mat
     ctx.globalAlpha = p.opacity;
     ctx.translate(p.x, p.y);
     ctx.rotate(p.rotation);
-    ctx.fillStyle = '#c9a769';
+    ctx.fillStyle = '#e3a68c';
     ctx.beginPath();
     ctx.ellipse(0, 0, p.size, p.size * 0.6, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -241,7 +241,7 @@ function preloadCritical() {
 
 /* ===== COUNTDOWN ===== */
 (function () {
-  const weddingDate = new Date('March 13, 2027 16:30:00').getTime();
+  const weddingDate = new Date('March 20, 2027 16:30:00').getTime();
   const countdownEl = document.getElementById('countdown');
 
   function animateNum(id, val) {
@@ -703,7 +703,7 @@ function fireOpenConfetti() {
   canvas.height = window.innerHeight;
   canvas.style.display = 'block';
 
-  const COLORS = ['#b8935a', '#d9c08e', '#8c6a32', '#f4efe4', '#fff8e7', '#e8a0b0', '#9ad1c9'];
+  const COLORS = ['#c8775a', '#ebb79e', '#9a4f37', '#f7ece4', '#e8d2b8', '#dfa9a2', '#a9b89c'];
   const SHAPES = ['circle', 'rect', 'diamond', 'heart'];
   const cx = canvas.width / 2;
   const cy = canvas.height * 0.42;
@@ -769,7 +769,7 @@ function lanzarCorazones() {
   container.className = 'hearts-rise';
   document.body.appendChild(container);
 
-  const COLORS = ['#b8935a', '#d9c08e', '#e8a0b0', '#f4efe4', '#9ad1c9'];
+  const COLORS = ['#c8775a', '#ebb79e', '#dfa9a2', '#f7ece4', '#a9b89c'];
   const count = 26;
 
   for (let i = 0; i < count; i++) {
