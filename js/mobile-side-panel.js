@@ -154,8 +154,7 @@
       body.mp-panel-open .v3-amp { font-size: 1.5rem; margin: 6px 0; }
 
       body.mp-panel-open .v3-map-frame iframe { height: 160px; }
-      body.mp-panel-open .v3-schedule { gap: 6px; }
-      body.mp-panel-open .v3-schedule-item { min-width: 0; flex: 1 1 0; padding: 8px 4px; }
+      body.mp-panel-open .v3-gift-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
 
       body.mp-panel-open .itinerary-wrap { max-width: 100%; }
       body.mp-panel-open .timeline-node { width: 42px; height: 42px; }
